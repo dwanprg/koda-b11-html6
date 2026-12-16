@@ -5,52 +5,246 @@
 }
 
 body {
-  padding: 10px;
-  background-color: lightgreen;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  background-color: hwb(0 91% 9%);
 }
 
 .container {
-  position: relative;
-  width: 50%;
-  height: 100%;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+header {
+  width: 100%;
+  max-width: 760px;
+  background-color: white;
+  border-radius: 1000px;
+  padding: 12px 14px;
+  text-align: center;
+  font-weight: bold;
   margin: 0 auto;
 }
 
-@media(width>=768px) {
-  .box {
-    position: absolute;
-  }
+header ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
 
-  li {
-    display: inline-block;
-  }
-}
-
-@media(width<768px) {
-  .box {
-    position: relative;
-  }
-
-  li {
-    display: block;
-  }
-}
-
-.box {
-  background-color: white;
-  width: 100%;
-  border-radius: 20px;
-  text-align: center;
-  font-weight: bold;
 }
 
 li {
+  flex: 1;
   list-style: none;
-  padding: 20px;
+  padding: 14px 24px;
+  border-radius: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
 }
 
+li:nth-child(1),
 li:hover {
-  background-color: lightgreen;
-  border-radius: 20px;
-  margin: 5px;
+  background-color: beige;
+}
+
+.home {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  display: flex;
+  gap: 12px;
+  min-height: 540px;
+}
+
+.left-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-cards {
+  flex: 1.65;
+  background-color: beige;
+  border-radius: 16px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.top-cards h1 {
+  font-size: 46px;
+  font-weight: 900;
+}
+
+.title-arrow {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.arrow {
+  width: 275px;
+  height: 2px;
+  background-color: black;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.top-cards p {
+  max-width: 340px;
+  font-size: 12px;
+}
+
+.bottom-cards {
+  flex: 1;
+  display: flex;
+  gap: 12px;
+}
+
+.small-cards {
+  flex: 1;
+  min-height: 185px;
+  border-radius: 16px;
+  background-color: beige;
+  display: flex;
+  padding: 18px;
+  align-items: flex-end;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  background-size: cover;
+  background-position: center;
+}
+
+.ripstop {
+  background-image: url("../images/ripstop.jpg");
+}
+
+.insulated {
+  background-image: url("../images/insulated.jpg");
+}
+
+.right-col {
+  flex: 1;
+  padding: 24px;
+  min-height: 540px;
+  border-radius: 16px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background-size: cover;
+  background-position: center;
+  background-image: url("../images/adventure.jpg");
+}
+
+.shop-now {
+  margin-top: auto;
+  margin-right: 200px;
+  align-self: center;
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right-button {
+  display: flex;
+  justify-content: right;
+  gap: 12px;
+}
+
+.btn-light,
+.btn-outline {
+  height: 40px;
+  padding: 10px;
+  border-radius: 1000px;
+  text-decoration: none;
+  display: flex;
+  font-size: 12px;
+  font-weight: bold;
+  align-items: center;
+  gap: 14px;
+}
+
+.btn-light {
+  background-color: white;
+  color: black;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
+
+.btn-light:hover,
+.btn-outline:hover {
+  background-color: beige;
+  color: black;
+}
+
+@media(width<768px) {
+  header {
+    border-radius: 24px;
+  }
+
+  header ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  main,
+  .bottom-cards {
+    flex-direction: column;
+  }
+
+  .top-cards h1 {
+    font-size: 32px;
+  }
+
+  .right-col {
+    min-height: 420px;
+    padding: 20px;
+  }
+
+  .right-button {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-light,
+  .btn-outline {
+    width: 100%;
+  }
 }
