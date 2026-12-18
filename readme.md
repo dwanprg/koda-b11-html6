@@ -43,7 +43,6 @@ memodifikasi navigation bar dengan ketentuan:
 - `.shop-now` : Membuat tombol bulat transparan (`background-color: rgba(0, 0, 0, 0.55)`, `border-radius: 50%`) di area tengah-bawah kolom kanan.
 - `.right-button`, `.btn-light`, `.btn-outline` : Menata tombol `LEARN MORE` dan `CONTACT US` sejajar ke kanan (`justify-content: flex-end`) beserta efek `:hover` berwarna `beige`.
 - `@media (width < 768px)` : Menyesuaikan tampilan untuk layar kecil/HP dengan mengubah `header ul`, `main`, `.bottom-cards`, dan `.right-button` menjadi vertikal (`flex-direction: column`), mereset `margin-right` pada `.shop-now`, serta melebarkan tombol menjadi `width: 100%`.
-```[cite: 23, 24]
 
 ### Contoh Navigation Bar
 
