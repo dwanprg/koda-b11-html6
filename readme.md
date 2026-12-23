@@ -55,17 +55,23 @@ memodifikasi navigation bar dengan ketentuan:
 ### Contoh Navigation Bar
 
 <p align="center">
-  <img src="./images/nav-web.jpg" alt="contoh navbar" width="500">
+  <img src="./images/nav-web.jpg" alt="contoh navbar" width="250">
 </p>
 
 ### Contoh Content
 
 <p align="center">
-  <img src="./images/content-web.jpg" alt="contoh content web" width="500">
+  <img src="./images/content-web.jpg" alt="contoh content web" width="250">
 </p>
 
 ### Hasil Navigation Bar Menggunakan "Styling Flexbox"
 
 <p align="center">
-  <img src="./images/media-query.gif" alt="hasil flexbox" width="500">
+  <img src="./images/media-query.gif" alt="hasil flexbox" width="250">
+</p>
+
+### Hasil Navigation Bar Menggunakan jsDOM
+
+<p align="center">
+  <img src="./images/navbar.gif" alt="hasil flexbox" width="250">
 </p>
