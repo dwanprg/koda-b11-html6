@@ -4,6 +4,14 @@ memodifikasi navigation bar dengan ketentuan:
 2. sesuaikan responsive.
 3. buatkan konten untuk halamannya, semenarik mungkin dengan menggunakan memanfaatkan tata letak flexbox.
 
+## MINITASK jsDOM
+
+1. tambahkan navbar pada tugas sebelumnnya html6.
+2. membuat hamburger menu pada navbar.
+3. hamburger menu hanya akan muncul ketika ada dalam tampilan layar kecil.
+4. berikan interaksi, ketika ditekan maka akan memunculkan link navigasi lainnya dalam navbar tersebut.
+5. ketika sudah muncul dan ditekan kembali, akan menghilangkan link navigasi.
+
 ## Tag HTML yang Dipakai
 
 - `<!DOCTYPE html>` : Menandakan dokumen HTML5.
