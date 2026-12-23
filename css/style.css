@@ -31,12 +31,63 @@ header {
   margin: 0 auto;
 }
 
-header ul {
+header nav {
   display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.hamb {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid black;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.hamb .bar {
+  width: 24px;
+  height: 3px;
+  background-color: black;
+}
+
+header ul {
+  display: none;
   flex-direction: row;
   align-items: center;
   gap: 8px;
+  flex: 1;
+}
 
+.hamb .icon-x {
+  display: none;
+  width: 24px;
+  height: 24px;
+}
+
+.hamb.open .bar {
+  display: none;
+}
+
+.hamb.open .icon-x {
+  display: block;
+}
+
+.hamb:hover {
+  background-color: beige;
+}
+
+.top-text {
+  font-size: 16px;
+  font-weight: 900;
+  padding-left: 8px;
 }
 
 li {
@@ -177,6 +228,7 @@ main {
   font-weight: bold;
   text-align: center;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
 }
@@ -216,14 +268,36 @@ main {
   color: black;
 }
 
+@media (width >=768px) {
+  header nav.show-nav .top-text {
+    display: none;
+  }
+
+  header nav.show-nav ul {
+    display: flex;
+  }
+}
+
 @media (width < 768px) {
   header {
     border-radius: 24px;
   }
 
+  header nav {
+    flex-wrap: wrap;
+  }
+
+  header nav.show-nav ul {
+    display: flex;
+  }
+
   header ul {
+    order: 3;
+    width: 100%;
     flex-direction: column;
+    flex-basis: 100%;
     align-items: stretch;
+    margin-top: 10px;
   }
 
   main,
@@ -240,10 +314,6 @@ main {
     padding: 20px;
   }
 
-  .shop-now {
-    margin-right: 0;
-  }
-
   .right-button {
     width: 100%;
     flex-direction: column;
@@ -254,5 +324,9 @@ main {
   .btn-outline {
     width: 100%;
     justify-content: center;
+  }
+
+  .shop-now {
+    margin-right: 150px;
   }
 }
