@@ -7,6 +7,8 @@ text.textContent = "Menu"
 const hambBtn = document.createElement("button")
 hambBtn.setAttribute("type", "button")
 hambBtn.setAttribute("class", "hamb")
+hambBtn.setAttribute("aria-label", "Toggle Menu")
+hambBtn.setAttribute("aria-expanded", "false")
 
 for (let x = 0; x < 3; x++) {
   const line = document.createElement("span")
@@ -25,5 +27,6 @@ nav.append(hambBtn)
 
 hambBtn.addEventListener("click", () => {
   nav.classList.toggle("show-nav")
-  hambBtn.classList.toggle("open")
+  const isOpen = hambBtn.classList.toggle("open")
+  hambBtn.setAttribute("aria-expanded", String(isOpen))
 })
