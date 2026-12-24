@@ -216,7 +216,7 @@ main {
 
 .shop-now {
   margin-top: auto;
-  margin-right: 200px;
+  margin-right: 0;
   align-self: center;
   width: 82px;
   height: 82px;
@@ -235,6 +235,7 @@ main {
 
 .right-button {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
   gap: 12px;
 }
@@ -305,6 +306,7 @@ footer {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 48px;
 }
 
@@ -335,11 +337,6 @@ footer {
 
 .footer-col li:hover {
   background-color: beige;
-}
-
-.footer-col li:nth-child(1),
-.footer-col li:hover {
-  background-color: transparent;
 }
 
 .footer-col a {
@@ -433,10 +430,6 @@ footer {
     justify-content: center;
   }
 
-  .shop-now {
-    margin-right: 0;
-  }
-
   footer {
     padding: 24px 20px;
   }
@@ -447,7 +440,6 @@ footer {
   }
 
   .footer-links {
-    flex-wrap: wrap;
     gap: 24px;
   }
 
