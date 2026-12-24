@@ -90,7 +90,7 @@ header ul {
   padding-left: 8px;
 }
 
-li {
+header li {
   flex: 1;
   list-style: none;
   padding: 14px 24px;
@@ -102,8 +102,8 @@ li {
   cursor: pointer;
 }
 
-li:nth-child(1),
-li:hover {
+header li:nth-child(1),
+header li:hover {
   background-color: beige;
 }
 
@@ -327,19 +327,19 @@ footer {
 }
 
 .footer-col li {
-  flex: none;
-  justify-content: flex-start;
+  list-style: none;
   padding: 6px 12px;
   border-radius: 1000px;
+  cursor: pointer;
+}
+
+.footer-col li:hover {
+  background-color: beige;
 }
 
 .footer-col li:nth-child(1),
 .footer-col li:hover {
   background-color: transparent;
-}
-
-.footer-col li:hover {
-  background-color: beige;
 }
 
 .footer-col a {
@@ -434,7 +434,7 @@ footer {
   }
 
   .shop-now {
-    margin-right: 150px;
+    margin-right: 0;
   }
 
   footer {
