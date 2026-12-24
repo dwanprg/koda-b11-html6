@@ -36,10 +36,9 @@ header ul {
   flex-direction: row;
   align-items: center;
   gap: 8px;
-
 }
 
-li {
+header li {
   flex: 1;
   list-style: none;
   padding: 14px 24px;
@@ -51,8 +50,8 @@ li {
   cursor: pointer;
 }
 
-li:nth-child(1),
-li:hover {
+header li:nth-child(1),
+header li:hover {
   background-color: beige;
 }
 
@@ -165,7 +164,7 @@ main {
 
 .shop-now {
   margin-top: auto;
-  margin-right: 200px;
+  margin-right: 0;
   align-self: center;
   width: 82px;
   height: 82px;
@@ -183,6 +182,7 @@ main {
 
 .right-button {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
   gap: 12px;
 }
@@ -251,6 +251,7 @@ footer {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 48px;
 }
 
@@ -272,15 +273,9 @@ footer {
 }
 
 .footer-col li {
-  flex: none;
-  justify-content: flex-start;
+  list-style: none;
   padding: 6px 12px;
   border-radius: 1000px;
-}
-
-.footer-col li:nth-child(1),
-.footer-col li:hover {
-  background-color: transparent;
 }
 
 .footer-col li:hover {
@@ -344,10 +339,6 @@ footer {
     padding: 20px;
   }
 
-  .shop-now {
-    margin-right: 0;
-  }
-
   .right-button {
     width: 100%;
     flex-direction: column;
@@ -370,7 +361,6 @@ footer {
   }
 
   .footer-links {
-    flex-wrap: wrap;
     gap: 24px;
   }
 
